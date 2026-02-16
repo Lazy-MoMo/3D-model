@@ -186,17 +186,5 @@ Try running with:
 
 ## Author
 
-Abhishekh Joshi (Roll No: 30)
+Abhishekh Joshi (Roll No: 27)
 
-## Course
-
-COMP-342: Computer Graphics Algorithms  
-Kathmandu University, Dhulikhel, Kavre
-
-## Submission Date
-
-February 14, 2025
-
-## Notes
-
-This implementation focuses on educational clarity and understanding of 3D transformation concepts. For production graphics applications, modern graphics APIs and techniques (WebGL, Vulkan, DirectX 12) are recommended.
